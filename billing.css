@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f2f2f2;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+
+.billing .card{
+    width: 400px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+    padding: 30px;
+}
+.h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+.billing .card .inputBox{
+    margin-bottom: 20px;
+}
+.billing .card .inputBox span{
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+.billing .card .inputBox input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.billing .card .inputBox input:focus{
+    border-color: #007bff;
+    outline: none;
+}
+.billing .card .button{
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.billing .card .button:hover{
+    background: #0056b3;
+}
+.billing .card .total{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+}
